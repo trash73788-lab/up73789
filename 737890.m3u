@@ -1759,7 +1759,7 @@ http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="cz" group-title="Czech Republic" tvg-name="Elektrika TV ",Elektrika TV 
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545" tvg-country="cz" group-title="Czech Republic" tvg-name="Food Network (Czech Republic)",Food Network (Czech Republic)
+#EXTINF:-1 tvg-id="FoodNetwork.cz@SD" tvg-logo="https://i.imgur.com/n6TDcKH.png" tvg-country="cz" group-title="Motion Bros. | Foods" tvg-name="Food Network Czech Republic",Food Network Czech Republic
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-country="cz" group-title="Czech Republic" tvg-name="Golf Channel (Czech Republic)",Golf Channel (Czech Republic)
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
@@ -3297,10 +3297,6 @@ https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8
 https://jmp2.uk/plu-68750875759366af05a151ce.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmThriller.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoPNG.png" tvg-country="de" group-title="Germany" tvg-name="Pluto TV Film Thriller",Pluto TV Film Thriller
 https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFood.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png" tvg-country="de" group-title="Germany" tvg-name="Pluto TV Food",Pluto TV Food
-https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFood.de@GB" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png" tvg-country="de" group-title="Germany" tvg-name="Pluto TV Food GB",Pluto TV Food GB
-https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFranBesteMamaMomente.de@DACH" tvg-logo="https://images.pluto.tv/channels/69b968e011fc7b9e27c0d958/colorLogoPNG_1777469414817.png" tvg-country="de" group-title="Germany" tvg-name="Pluto TV Fran: Beste Mama-Momente",Pluto TV Fran: Beste Mama-Momente
 https://jmp2.uk/plu-69b968e011fc7b9e27c0d958.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFrenchCollection.de@FR" tvg-logo="https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoPNG.png" tvg-country="de" group-title="Germany" tvg-name="Pluto TV French Collection",Pluto TV French Collection
@@ -4187,7 +4183,7 @@ https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FIXTV.hu@SD" tvg-logo="https://i.imgur.com/PLhh0Ps.png" tvg-country="hu" group-title="Hungary" tvg-name="FIX TV  ",FIX TV  
 https://fixhd.tv:8082/fix/1080i/playlist.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="hu" group-title="Hungary" tvg-name="Food Network (Hungary)",Food Network (Hungary)
+#EXTINF:-1 tvg-id="FoodNetwork.hu@SD" tvg-logo="https://i.imgur.com/YqmUCci.png" tvg-country="hu" group-title="Motion Bros. | Foods" tvg-name="Food Network (Hungary)",Food Network Hungary
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="Galaxy4.hu@SD" tvg-logo="https://i.imgur.com/fTG99xh.png" tvg-country="hu" group-title="Hungary" tvg-name="Galaxy4",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
@@ -5131,8 +5127,14 @@ https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8
 https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E9F/playlist.m3u8
 #EXTINF:-1 tvg-id="FMITALIA.it@SD" tvg-logo="https://i.imgur.com/54CO2u9.png" tvg-country="it" group-title="Italy" tvg-name="FM ITALIA ",FM ITALIA 
 https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="it" group-title="Italy" tvg-name="Food Network (Italy) ",Food Network (Italy) 
+#EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-logo="https://i.imgur.com/l0k4hpJ.png" tvg-country="it" group-title="Motion Bros. | Foods" tvg-name="Food Network Italy",Food Network Italy
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-logo="https://i.imgur.com/l0k4hpJ.png" tvg-country="it" group-title="Motion Bros. | Foods" tvg-name="Food Network Italy",Food Network Italy
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.dz@SD" tvg-logo="https://i.imgur.com/QCNfGis.png" tvg-country="dz" group-title="Motion Bros. | Foods" tvg-name="Food Network Arabic",Food Network Arabic
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="RecipeTV.us@SD" tvg-logo="https://i.imgur.com/ibHN3Po.png" tvg-country="dz" group-title="Motion Bros. | Foods" tvg-name="Recipe TV",Recipe TV
+https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GamberoRossoChannel.it@SD" tvg-logo="https://i.imgur.com/x5cwb1q.png" tvg-country="it" group-title="Italy" tvg-name="Gambero Rosso Channel ",Gambero Rosso Channel 
 https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8
 #EXTINF:-1 tvg-id="Giallo.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Giallo_-_Logo_2014.svg/960px-Giallo_-_Logo_2014.svg.png" tvg-country="it" group-title="Italy" tvg-name="Giallo ",Giallo 
@@ -8827,8 +8829,6 @@ http://31.148.48.15/Feniks_plus_kino/index.m3u8
 https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FONTV.ru@HD" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" tvg-country="ru" group-title="Russia" tvg-name="FON TV ",FON TV 
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="ru" group-title="Russia" tvg-name="Food Network (Russia) ",Food Network (Russia) 
-http://stream.mcquack.net/298/index.m3u8
 #EXTINF:-1 tvg-id="Fox.ru@SD" tvg-logo="https://i.imgur.com/nr1Y67Z.png" tvg-country="ru" group-title="Russia" tvg-name="Fox (Russia) ",Fox (Russia) 
 http://stream.mcquack.net/182/index.m3u8
 #EXTINF:-1 tvg-id="FoxLife.ru@SD" tvg-logo="https://i.imgur.com/O2miSLA.png" tvg-country="ru" group-title="Russia" tvg-name="Fox Life ",Fox Life 
@@ -9177,19 +9177,19 @@ http://31.148.5.241/kanal_11/index.m3u8
 https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RodnoeKino.ru@SD" tvg-logo="https://i.imgur.com/H70LxoZ.png" tvg-country="ru" group-title="Russia" tvg-name="Rodnoe Kino ",Rodnoe Kino 
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="RTArabicHD.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Arabic HD",RT Arabic HD 
+#EXTINF:-1 tvg-id="RTArabicHD.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Arabic HD",RT Arabic HD
 https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="RTArabic720.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Arabic 720",RT Arabic  
+#EXTINF:-1 tvg-id="RTArabic720.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Arabic 720",RT Arabic 720
 https://rt-arb.rttv.com/dvr/rtarab/playlist_2500Kb.m3u8
-#EXTINF:-1 tvg-id="RTArabic540.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Arabic 540",RT Arabic  
+#EXTINF:-1 tvg-id="RTArabic540.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Arabic 540",RT Arabic 540
 https://rt-arb.rttv.com/dvr/rtarab/playlist_1600Kb.m3u8
-#EXTINF:-1 tvg-id="RTEnglish.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT English",RT English  
+#EXTINF:-1 tvg-id="RTEnglish.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT English",RT English
 https://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
-#EXTINF:-1 tvg-id="RTEspanol.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Espanol",RT Español  
+#EXTINF:-1 tvg-id="RTEspanol.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Espanol",RT Espanol
 https://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
-#EXTINF:-1 tvg-id="RTDeutsch.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Deutsch",RT Deutsch  
+#EXTINF:-1 tvg-id="RTDeutsch.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Deutsch",RT Deutsch
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_2500Kb.m3u8
-#EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Balkan",RT Balkan  
+#EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-logo="https://i.imgur.com/VqNRCEs.png" tvg-country="ru" group-title="Russia" tvg-name="RT Balkan",RT Balkan
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist_2500Kb.m3u8
 #EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" tvg-country="ru" group-title="Russia" tvg-name="RT Balkan ",RT Balkan 
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
@@ -9691,7 +9691,7 @@ https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" http-user-agent="'Mozilla/5.0" tvg-name="Cartoonito Asia" tvg-country="sg" group-title="Singapore",Cartoonito Asia
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1 tvg-id="AsianFoodNetwork.sg@Vietnam" tvg-logo="https://i.imgur.com/pux6WN8.png" tvg-country="sg" group-title="Singapore" tvg-name="Asian Food Network Vietnam ",Asian Food Network Vietnam 
+#EXTINF:-1 tvg-id="AsianFoodNetwork.sg@Vietnam" tvg-logo="https://i.imgur.com/hlFSuMC.png" tvg-country="sg" group-title="Motion Bros. | Foods" tvg-name="Asian Food Network Vietnam",Asian Food Network Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="CNA.sg@SD" tvg-logo="https://i.imgur.com/awIDugE.png" tvg-country="sg" group-title="Singapore" tvg-name="CNA (Singapore)  ",CNA (Singapore)  
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
@@ -11147,8 +11147,6 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1 tvg-id="FMTV.uk@SD" tvg-logo="https://i.imgur.com/vPxvbVv.png" tvg-country="uk" group-title="United Kingdom" tvg-name="FMTV ",FMTV 
 https://s2.tvdatta.com:3307/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="Foodxp.uk@SD" tvg-logo="https://i.imgur.com/zOWog5j.png" http-referrer="https://bhoomtv.org/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36" tvg-country="uk" group-title="United Kingdom" tvg-name="Foodxp ",Foodxp 
-https://techtraveleat.in/stream.m3u8?id=foodxp
 #EXTINF:-1 tvg-id="GarshomTV.uk@SD" tvg-logo="https://i.imgur.com/KnbwUyb.png" tvg-country="uk" group-title="United Kingdom" tvg-name="Garshom TV  ",Garshom TV  
 https://og2qd3aal7an-hls-live.5centscdn.com/garshomtv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png" tvg-country="uk" group-title="United Kingdom" tvg-name="GB News ",GB News 
@@ -11401,9 +11399,9 @@ http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FloRacing.us@HD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" tvg-country="us" group-title="United States" tvg-name="FloRacing ",FloRacing 
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="us" group-title="United States" tvg-name="Food Network (United States) ",Food Network (United States) 
+#EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://i.imgur.com/BG1muWs.png" tvg-country="us" group-title="Motion Bros. | Foods" tvg-name="Food Network United States",Food Network United States
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="us" group-title="United States" tvg-name="Food Network Latin America ",Food Network Latin America 
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/aSqUU0B.png" tvg-country="us" group-title="Motion Bros. | Foods" tvg-name="Food Network Latin America ",Food Network Latin America 
 http://168.196.127.137:6001/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KBSI" tvg-logo="https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png" tvg-country="us" group-title="United States" tvg-name="Fox (United States) KBSI  ",Fox (United States) KBSI  
 https://live.field59.com/kbsi/kbsi1/playlist.m3u8
@@ -12599,15 +12597,15 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran Rokia" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-1.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran Rokia
 https://archive.org/download/rokia-27/Rokia-27.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-2.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",ياسين الجزائري
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-2.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://media.assabile.com/assabile/recitations_7892537823/mp3/al-qari-yassen-002-al-baqara-3341-3968.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-12.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",عبد العزيز سحيم
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-12.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://media.assabile.com/assabile/recitations_7892537823/mp3/rachid-belalia/rachid-belalia-001-al-fatiha-19090-9795.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-14.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",محمد مقاتلي الإبراهيمي
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-14.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://media.assabile.com/assabile/recitations_7892537823/mp3/mohamed-al-muqatil-al-ibrahimi/mohamed-al-muqatil-al-ibrahimi-001-al-fatiha-43732-1382.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-11.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",يحيى بن عبد العزيز اليحيى
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-11.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://media.assabile.com/assabile/recitations_7892537823/mp3/yahya-bin-abdul-aziz-al-yahya/yahya-bin-abdul-aziz-al-yahya-016-an-nahl-36052-8564.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-9.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",علي جابر
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-9.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://ia601004.us.archive.org/29/items/ali-jaber-all/Ali%20Jaber%20All.mp3
 #EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-13.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://media.assabile.com/assabile/recitations_7892537823/mp3/abdelaziz-suhaim/abdelaziz-suhaim-001-al-fatiha-90307001-5224.mp3
