@@ -1755,14 +1755,16 @@ http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956" tvg-country="cz" group-title="Czech Republic" tvg-name="Discovery Channel (Czech Republic)",Discovery Channel (Czech Republic)
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="cz" group-title="Czech Republic" tvg-name="Disney Channel (Czech Republic)",Disney Channel (Czech Republic)
+#EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="cz" group-title="Czech Republic" tvg-name="Disney Channel Czech Republic",Disney Channel Czech Republic
 http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="cz" group-title="Czech Republic" tvg-name="Elektrika TV ",Elektrika TV 
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.cz@SD" tvg-logo="https://i.imgur.com/n6TDcKH.png" tvg-country="cz" group-title="Motion Bros. | Foods" tvg-name="Food Network Czech Republic",Food Network Czech Republic
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCFood.uk@SD" tvg-logo="https://i.imgur.com/Y9zB42k.png" tvg-country="cz" group-title="Motion Bros. | Foods" tvg-name="BBC Food",BBC Food
-https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDRm9vZF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://i.imgur.com/BG1muWs.png" tvg-country="us" group-title="Motion Bros. | Foods" tvg-name="Food Network United States",Food Network United States
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/aSqUU0B.png" tvg-country="us" group-title="Motion Bros. | Foods" tvg-name="Food Network Latin America ",Food Network Latin America 
+http://168.196.127.137:6001/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-country="cz" group-title="Czech Republic" tvg-name="Golf Channel (Czech Republic)",Golf Channel (Czech Republic)
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924" tvg-country="cz" group-title="Czech Republic" tvg-name="HBO (Czech Republic)",HBO (Czech Republic)
@@ -5135,6 +5137,8 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.dz@SD" tvg-logo="https://i.imgur.com/QCNfGis.png" tvg-country="dz" group-title="Motion Bros. | Foods" tvg-name="Food Network Arabic",Food Network Arabic
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="BBCFood.uk@SD" tvg-logo="https://i.imgur.com/Y9zB42k.png" tvg-country="cz" group-title="Motion Bros. | Foods" tvg-name="BBC Food",BBC Food
+https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDRm9vZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="RecipeTV.us@SD" tvg-logo="https://i.imgur.com/ibHN3Po.png" tvg-country="dz" group-title="Motion Bros. | Foods" tvg-name="Recipe TV",Recipe TV
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GamberoRossoChannel.it@SD" tvg-logo="https://i.imgur.com/x5cwb1q.png" tvg-country="it" group-title="Italy" tvg-name="Gambero Rosso Channel ",Gambero Rosso Channel 
@@ -11405,10 +11409,6 @@ http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FloRacing.us@HD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" tvg-country="us" group-title="United States" tvg-name="FloRacing ",FloRacing 
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://i.imgur.com/BG1muWs.png" tvg-country="us" group-title="Motion Bros. | Foods" tvg-name="Food Network United States",Food Network United States
-http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/aSqUU0B.png" tvg-country="us" group-title="Motion Bros. | Foods" tvg-name="Food Network Latin America ",Food Network Latin America 
-http://168.196.127.137:6001/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KBSI" tvg-logo="https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png" tvg-country="us" group-title="United States" tvg-name="Fox (United States) KBSI  ",Fox (United States) KBSI  
 https://live.field59.com/kbsi/kbsi1/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KCPQ" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" tvg-country="us" group-title="United States" tvg-name="Fox (United States) KCPQ ",Fox (United States) KCPQ 
