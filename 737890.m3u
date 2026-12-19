@@ -44,7 +44,7 @@ https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=bac
 #EXTINF:-1 tvg-id="FieriTv.al@HD" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" tvg-country="al" group-title="Albania" tvg-name="Fieri Tv ",Fieri Tv 
 https://live.fieritv.com/hls/fieritv/index.m3u8
 #EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Arabfields.com" tvg-logo="https://motionbros.org/img/tv/arabfields.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Arabfields.com
-https://6sdf547hg.b-cdn.net/arabfields.mp4
+https://archive.org/download/arabfields_202612/arabfields.mp4
 #EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg Asia" tvg-logo="https://motionbros.org/img/channel/bloomberg.jpeg" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg Asia
 https://www.bloomberg.com/media-manifest/streams/asia.m3u8
 #EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg USA" tvg-logo="https://motionbros.org/img/channel/bloomberg-1.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg USA
@@ -12603,15 +12603,15 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran Rokia" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-1.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran Rokia
 https://archive.org/download/rokia-27/Rokia-27.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-2.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-2.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",ياسين الجزائري
 https://media.assabile.com/assabile/recitations_7892537823/mp3/al-qari-yassen-002-al-baqara-3341-3968.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-12.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-12.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",عبد العزيز سحيم
 https://media.assabile.com/assabile/recitations_7892537823/mp3/rachid-belalia/rachid-belalia-001-al-fatiha-19090-9795.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-14.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-14.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",محمد مقاتلي الإبراهيمي
 https://media.assabile.com/assabile/recitations_7892537823/mp3/mohamed-al-muqatil-al-ibrahimi/mohamed-al-muqatil-al-ibrahimi-001-al-fatiha-43732-1382.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-11.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-11.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",يحيى بن عبد العزيز اليحيى
 https://media.assabile.com/assabile/recitations_7892537823/mp3/yahya-bin-abdul-aziz-al-yahya/yahya-bin-abdul-aziz-al-yahya-016-an-nahl-36052-8564.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-9.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
+#EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-9.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",علي جابر
 https://ia601004.us.archive.org/29/items/ali-jaber-all/Ali%20Jaber%20All.mp3
 #EXTINF:-1 tvg-id="Motion Bros. | Quran" tvg-name="Quran" tvg-logo="https://motionbros.org/img/radio/motion-bros-portrait-quran-13.png" group-title="Motion Bros. | Quran" tvg-language="Arabic" tvg-country="Algeria",Quran
 https://media.assabile.com/assabile/recitations_7892537823/mp3/abdelaziz-suhaim/abdelaziz-suhaim-001-al-fatiha-90307001-5224.mp3
