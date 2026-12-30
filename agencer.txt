@@ -1,0 +1,49 @@
+====================================================
+SECTION MOTION BROS — DESKTOP / MOBILE / ANDROID TV
+====================================================
+Motion Bros. | Quran, 3:4, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Sports, 3:4, LIVE + LIVE, #87FF0F + #ff0000 + #000000 + #ffffff
+Motion Bros. | Extreme Sports and Outdoor, 7:5, LIVE + LIVE, #FFDD00 + #000000
+Motion Bros. | Algeria, 3:4, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | News, 3:4, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Feed, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Toons, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Movies & Series, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Arabic, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Foods, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Radio, 3:4, LIVE + LIVE, #ff0000 + #ffffff
+Motion Bros. | Documentary, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+Recently Watched, 16:9, LIVE + LIVE, #ff0000 + #ffffff
+
+==========================================
+FOOTER ADS — DESKTOP / MOBILE / ANDROID TV
+==========================================
+
+mb-footer-ads-desk : 100 %, auto, 0, A=15, V=30, RP=15+60
+
+https://motionbros.org/img/footer/mb-footer-ads-desk.png
+https://motionbros.org/img/footer/mb-footer-ads-desk-1.png
+
+==========================================
+VIDEO ADS — PLAYER MID-ROLL ADVERTISEMENTS
+==========================================
+
+Ads-video : F=30, R=Boucle
+
+https://archive.org/download/ads_20261030/ads.mp4
+https://archive.org/download/ads-2_202612/ads-2.mp4
+
+==========================================
+Notification
+==========================================
+
+notif : F=30, A=15
+
+==========================================
+UPDATE
+==========================================
+
+https://motionbros.org/iptv/apk/update/update.apk
+
+
+
