@@ -2166,8 +2166,6 @@ https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8
 https://concordca.cablecast.tv/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="ContraCostaTV.us@SD" tvg-logo="https://i.imgur.com/m7wkmze.png" group-title="United States",Contra Costa College TV [Geo-blocked]
 https://reflect-contra-costa.cablecast.tv/live-7/live/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/m7wkmze.png" group-title="United States",Cox Meriden Public Access Channel 15 (Meriden CT) 
-http://applevalley.coxctv.com/live-1/live/live.m3u8
 #EXTINF:-1 tvg-id="CreaTVChannel27.us@SD" tvg-logo="https://i.imgur.com/m7wkmze.png" group-title="United States",CreaTV Bay Voice TV Channel 27 (San Jose CA) 
 https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8
 #EXTINF:-1 tvg-id="CreaTVChannel28.us@SD" tvg-logo="https://i.imgur.com/m7wkmze.png" group-title="United States",CreaTV Classrooms Channel 28 (San Jose CA) 
