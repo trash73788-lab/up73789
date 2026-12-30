@@ -3,7 +3,7 @@ SECTION MOTION BROS — DESKTOP / MOBILE / ANDROID TV
 ====================================================
 Motion Bros. | Quran, 3:4, LIVE + LIVE, #ff0000 + #ffffff
 Motion Bros. | Sports, 3:4, LIVE + LIVE, #87FF0F + #ff0000 + #000000 + #ffffff
-Motion Bros. | Extreme Sports and Outdoor, 7:5, LIVE + LIVE, #FFDD00 + #000000
+Motion Bros. | Extreme Sports and Outdoor, 16:9, LIVE + LIVE, #FFDD00 + #000000
 Motion Bros. | Algeria, 3:4, LIVE + LIVE, #ff0000 + #ffffff
 Motion Bros. | News, 3:4, LIVE + LIVE, #ff0000 + #ffffff
 Motion Bros. | Feed, 16:9, LIVE + LIVE, #ff0000 + #ffffff
