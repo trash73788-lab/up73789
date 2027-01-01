@@ -66,9 +66,9 @@ https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live
 #EXTINF:-1 tvg-id="TOPBarca.es@SD" tvg-logo="https://i.imgur.com/aDb7mYZ.jpeg" tvg-country="es" group-title="Motion Bros. | Sports" tvg-name="Barca ",Barca 
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport1.fr@Germany" tvg-logo="https://motionbros.org/img/channel/eurosport-1.png" tvg-country="eu" group-title="Motion Bros. | Sports" tvg-name="Eurosport 1 Germany",Eurosport 1 Germany
+#EXTINF:-1 tvg-id="Eurosport1.fr@Germany" tvg-logo="https://i.imgur.com/zUImiOT.png" tvg-country="eu" group-title="Motion Bros. | Sports" tvg-name="Eurosport 1 Germany",Eurosport 1 Germany
 http://90.183.52.46:4000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport1.fr@Hungary" tvg-logo="https://motionbros.org/img/channel/eurosport-1.png" tvg-country="eu" group-title="Motion Bros. | Sports" tvg-name="Eurosport 1 Hungary",Eurosport 1 Hungary
+#EXTINF:-1 tvg-id="Eurosport1.fr@Hungary" tvg-logo="https://i.imgur.com/zUImiOT.png" tvg-country="eu" group-title="Motion Bros. | Sports" tvg-name="Eurosport 1 Hungary",Eurosport 1 Hungary
 http://88.212.7.14/live/esp1_hun/index.m3u8
 
 
@@ -237,13 +237,13 @@ Motion Bros. | Radio
 https://101smoothjazz.cdnstream1.com/b22139_128mp3
 #EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Kazi & Benmann Radio" tvg-logo="https://v1.pinimg.com/videos/iht/expMp4/9f/7f/7f/9f7f7f3e8da205eec5de8af87e36f206_720w.mp4" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Kazi & Benmann Radio
 https://archive.org/download/kazi-benmann-radio/kazi-benmann-radio.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Chaine 1" tvg-logo="http://motionbros.org/img/radio/chaine-1.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Chaine 1
+#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Chaine 1" tvg-logo="https://i.imgur.com/hjHdO8i.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Chaine 1
 https://webradio1.tda.dz:8001/Chaine1_64K.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Chaine 3" tvg-logo="http://motionbros.org/img/radio/chaine-3.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Chaine 3
+#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Chaine 3" tvg-logo="https://i.imgur.com/heqGfJx.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Chaine 3
 https://webradio1.tda.dz:8001/Chaine3_64K.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Radio Quran" tvg-logo="http://motionbros.org/img/radio/chaine-quran.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Radio Quran
+#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Radio Quran" tvg-logo="https://i.imgur.com/Cz8FLIY.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Radio Quran
 https://webradio1.tda.dz:8001/Coran_64K.mp3
-#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Radio Thaqafa" tvg-logo="http://motionbros.org/img/radio/chaine-thaqafa.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Radio Thaqafa
+#EXTINF:-1 tvg-id="Motion Bros. | Radio" tvg-name="Algeria Radio Thaqafa" tvg-logo="https://i.imgur.com/HAFSdMx.png" group-title="Motion Bros. | Radio" tvg-language="Arabic" tvg-country="Algeria",Algeria Radio Thaqafa
 https://webradio3.tda.dz:8001/Culture_64K.mp3
 
 
@@ -251,7 +251,7 @@ https://webradio3.tda.dz:8001/Culture_64K.mp3
 Motion Bros. | Feed
 =====================
 
-#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Arabfields.com" tvg-logo="https://motionbros.org/img/tv/arabfields.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Arabfields.com
+#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Arabfields.com" tvg-logo="https://i.imgur.com/yQskHSp.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Arabfields.com
 https://archive.org/download/arabfields_202612/arabfields.mp4
 
 #EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="ReutersTV.us@SD" tvg-logo="https://i.imgur.com/qAMKycd.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Reuters
@@ -261,11 +261,11 @@ https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playli
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="DW.de@Arabic" tvg-logo="https://i.imgur.com/zAZiIUA.png" tvg-country="de" group-title="Motion Bros. | Feed" tvg-name="DW Arabic ",DW Arabic 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg Asia" tvg-logo="https://motionbros.org/img/channel/bloomberg.jpeg" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg Asia
+#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg Asia" tvg-logo="https://i.imgur.com/7Pn5qpU.jpeg" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg Asia
 https://www.bloomberg.com/media-manifest/streams/asia.m3u8
-#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg USA" tvg-logo="https://motionbros.org/img/channel/bloomberg-1.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg USA
+#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg USA" tvg-logo="https://i.imgur.com/wOztYrS.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg USA
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg Europe" tvg-logo="https://motionbros.org/img/channel/bloomberg-2.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg Europe
+#EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Bloomberg Europe" tvg-logo="https://i.imgur.com/EEVFlEC.png" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Bloomberg Europe
 https://www.bloomberg.com/media-manifest/streams/eu.m3u8
 #EXTINF:-1 tvg-id="Motion Bros. | Feed" tvg-name="Biz TV" tvg-logo="https://play-lh.googleusercontent.com/iYYER6sK50EBWO5Ss-1OTSGPPfAw7z88EITUoxFuKrjdnyQbTvSbcMZ8NauFTP2AMpvpqG8LYZXJh9PULRvwIUE=w526-h296-rw" group-title="Motion Bros. | Feed" tvg-language="Arabic" tvg-country="Algeria",Biz TV
 https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8
@@ -3663,47 +3663,47 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 =======
 france
 =======
-#EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" tvg-logo="https://motionbros.org/img/channel/fashiontv.png" tvg-country="fr" group-title="France" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original
+#EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" tvg-logo="https://i.imgur.com/L4pnYKC.png" tvg-country="fr" group-title="France" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:-1 tvg-id="NouvelleCaledonie1ere.nc@SD" tvg-logo="https://motionbros.org/img/channel/nouvelle-caledonie-1.png" http-user-agent="'Mozilla/5.0" tvg-name="Nouvelle Calédonie 1" tvg-country="nc" group-title="New Caledonia",Nouvelle Calédonie 1
+#EXTINF:-1 tvg-id="NouvelleCaledonie1ere.nc@SD" tvg-logo="https://i.imgur.com/AaJp5j8.png" http-user-agent="'Mozilla/5.0" tvg-name="Nouvelle Calédonie 1" tvg-country="nc" group-title="New Caledonia",Nouvelle Calédonie 1
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
-#EXTINF:-1 tvg-id="France2.fr@SD" tvg-logo="https://motionbros.org/img/channel/france-2.png" tvg-country="fr" group-title="France" tvg-name="France 2",France 2
+#EXTINF:-1 tvg-id="France2.fr@SD" tvg-logo="https://i.imgur.com/AjOtAAj.png" tvg-country="fr" group-title="France" tvg-name="France 2",France 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="France3.fr@National" tvg-logo="https://motionbros.org/img/channel/france-3.png" tvg-country="fr" group-title="France" tvg-name="France 3",France 3
+#EXTINF:-1 tvg-id="France3.fr@National" tvg-logo="https://i.imgur.com/ivjYaW1.png" tvg-country="fr" group-title="France" tvg-name="France 3",France 3
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="France4.fr@SD" tvg-logo="https://motionbros.org/img/channel/france-4.png" tvg-country="fr" group-title="France" tvg-name="France 4",France 4
+#EXTINF:-1 tvg-id="France4.fr@SD" tvg-logo="https://i.imgur.com/EJrJh3q.png" tvg-country="fr" group-title="France" tvg-name="France 4",France 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="France5.fr@SD" tvg-logo="https://motionbros.org/img/channel/france-5.png" tvg-country="fr" group-title="France" tvg-name="France 5",France 5
+#EXTINF:-1 tvg-id="France5.fr@SD" tvg-logo="https://i.imgur.com/LS9RqOK.png" tvg-country="fr" group-title="France" tvg-name="France 5",France 5
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Franceinfo.fr@SD" tvg-logo="https://motionbros.org/img/channel/franceinfo.png" tvg-country="fr" group-title="France" tvg-name="Franceinfo",Franceinfo
+#EXTINF:-1 tvg-id="Franceinfo.fr@SD" tvg-logo="https://i.imgur.com/HpjVknE.png" tvg-country="fr" group-title="France" tvg-name="Franceinfo",Franceinfo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TF1.fr@SD" tvg-logo="https://motionbros.org/img/channel/tf1.png" tvg-country="fr" group-title="France" tvg-name="TF1",TF1
+#EXTINF:-1 tvg-id="TF1.fr@SD" tvg-logo="https://i.imgur.com/8Cw59WI.png" tvg-country="fr" group-title="France" tvg-name="TF1",TF1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="M6.fr@SD" tvg-logo="https://motionbros.org/img/channel/m6.svg" tvg-country="fr" group-title="France" tvg-name="M6",M6
+#EXTINF:-1 tvg-id="M6.fr@SD" tvg-logo="https://i.imgur.com/z2XYTBL.png" tvg-country="fr" group-title="France" tvg-name="M6",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="W9.fr@SD" tvg-logo="https://motionbros.org/img/channel/w9.png" tvg-country="fr" group-title="France" tvg-name="W9",W9
+#EXTINF:-1 tvg-id="W9.fr@SD" tvg-logo="https://i.imgur.com/xBRe5Xl.png" tvg-country="fr" group-title="France" tvg-name="W9",W9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TMC.fr@SD" tvg-logo="https://motionbros.org/img/channel/tmc.png" tvg-country="fr" group-title="France" tvg-name="TMC",TMC
+#EXTINF:-1 tvg-id="TMC.fr@SD" tvg-logo="https://i.imgur.com/TTfDC6j.png" tvg-country="fr" group-title="France" tvg-name="TMC",TMC
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TFX.fr@SD" tvg-logo="https://motionbros.org/img/channel/tfx.png" tvg-country="fr" group-title="France" tvg-name="TFX",TFX
+#EXTINF:-1 tvg-id="TFX.fr@SD" tvg-logo="https://i.imgur.com/bWlj9fy.png" tvg-country="fr" group-title="France" tvg-name="TFX",TFX
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Teva.fr@SD" tvg-logo="https://motionbros.org/img/channel/teva.png" tvg-country="fr" group-title="France" tvg-name="Teva",Teva
+#EXTINF:-1 tvg-id="Teva.fr@SD" tvg-logo="https://i.imgur.com/qlvSz0n.png" tvg-country="fr" group-title="France" tvg-name="Teva",Teva
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TF1SeriesFilms.fr@SD" tvg-logo="https://motionbros.org/img/channel/tf1-fs.png" tvg-country="fr" group-title="France" tvg-name="TF1 Series Films",TF1 Series Films
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr@SD" tvg-logo="https://i.imgur.com/hwCcvsq.png" tvg-country="fr" group-title="France" tvg-name="TF1 Series Films",TF1 Series Films
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://motionbros.org/img/channel/lci.png" tvg-country="fr" group-title="France" tvg-name="LCI",LCI
+#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://i.imgur.com/PRiru8o.png" tvg-country="fr" group-title="France" tvg-name="LCI",LCI
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.fr@SD" tvg-logo="https://motionbros.org/img/channel/comedie-centrale.png" tvg-country="fr" group-title="France" tvg-name="Comedy Central (France)",Comedy Central (France)
+#EXTINF:-1 tvg-id="ComedyCentral.fr@SD" tvg-logo="https://i.imgur.com/R6l9v0B.png" tvg-country="fr" group-title="France" tvg-name="Comedy Central (France)",Comedy Central (France)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.fr@HD" tvg-logo="https://motionbros.org/img/channel/comedie-centrale.png" tvg-country="fr" group-title="France" tvg-name="Comedy Central (France) HD",Comedy Central (France) HD
+#EXTINF:-1 tvg-id="ComedyCentral.fr@HD" tvg-logo="https://i.imgur.com/R6l9v0B.png" tvg-country="fr" group-title="France" tvg-name="Comedy Central (France) HD",Comedy Central (France) HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="LCP.fr@SD" tvg-logo="https://motionbros.org/img/channel/lcp.png" tvg-country="fr" group-title="France" tvg-name="LCP",LCP
+#EXTINF:-1 tvg-id="LCP.fr@SD" tvg-logo="https://i.imgur.com/Ea8qDii.png" tvg-country="fr" group-title="France" tvg-name="LCP",LCP
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-logo="https://motionbros.org/img/channel/france24.png" tvg-country="fr" group-title="France" tvg-name="France 24 Arabic",France 24 Arabic
+#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-logo="https://i.imgur.com/7Fg7L20.png" tvg-country="fr" group-title="France" tvg-name="France 24 Arabic",France 24 Arabic
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-logo="https://motionbros.org/img/channel/gulli.png" http-user-agent="'Mozilla/5.0" tvg-name="Gulli" tvg-country="fr" group-title="France",Gulli
+#EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-logo="https://i.imgur.com/czXMAYt.png" http-user-agent="'Mozilla/5.0" tvg-name="Gulli" tvg-country="fr" group-title="France",Gulli
 http://99.27.51.147:8080/Gulli/index.m3u8
-#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-logo="https://motionbros.org/img/channel/lequipe.png" http-user-agent="'Mozilla/5.0" tvg-name="L'équipe" tvg-country="fr" group-title="France",L'équipe
+#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/FI14Sr1.png" http-user-agent="'Mozilla/5.0" tvg-name="L'équipe" tvg-country="fr" group-title="France",L'équipe
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
 #EXTINF:-1 tvg-id="TraceAfrica.fr@SD" tvg-logo="https://i.imgur.com/kPUkoS7.png" http-referrer="https://trace.plus" http-user-agent="'Mozilla/5.0" tvg-name="Trace Africa" tvg-country="fr" group-title="France",Trace Africa
 https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
@@ -3715,7 +3715,7 @@ https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
 https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
 #EXTINF:-1 tvg-id="TraceCaribbean.fr@SD" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" http-referrer="https://trace.plus" http-user-agent="'Mozilla/5.0" tvg-name="Trace Caribbean" tvg-country="fr" group-title="France",Trace Caribbean
 https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceIvoire.fr@SD" tvg-logo="https://motionbros.org/img/channel/trace-cotedivoire.png" http-referrer="https://trace.plus" http-user-agent="'Mozilla/5.0" tvg-name="Trace Ivoire" tvg-country="fr" group-title="France",Trace Ivoire
+#EXTINF:-1 tvg-id="TraceIvoire.fr@SD" tvg-logo="https://i.imgur.com/omNhAlW.png" http-referrer="https://trace.plus" http-user-agent="'Mozilla/5.0" tvg-name="Trace Ivoire" tvg-country="fr" group-title="France",Trace Ivoire
 https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceJama.fr@SD" tvg-logo="https://i.imgur.com/pthX34m.png" http-referrer="https://trace.plus" http-user-agent="'Mozilla/5.0" tvg-name="Trace Jama" tvg-country="fr" group-title="France",Trace Jama
 https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8
@@ -3743,19 +3743,19 @@ https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
 https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TraceVanillaIslands.fr@SD" tvg-logo="https://i.imgur.com/ngF58fe.png" http-referrer="https://trace.plus" http-user-agent="'Mozilla/5.0" tvg-name="Trace Vanilla Islands" tvg-country="fr" group-title="France",Trace Vanilla Islands
 https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
-#EXTINF:-1 tvg-id="6ter.fr@SD" tvg-logo="https://motionbros.org/img/channel/6ter.png" tvg-country="fr" group-title="France" tvg-name="6ter",6ter
+#EXTINF:-1 tvg-id="6ter.fr@SD" tvg-logo="https://i.imgur.com/tmtspfn.png" tvg-country="fr" group-title="France" tvg-name="6ter",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="AB1.fr@SD" tvg-logo="https://motionbros.org/img/channel/ab1.png" tvg-country="fr" group-title="France" tvg-name="AB1",AB1
+#EXTINF:-1 tvg-id="AB1.fr@SD" tvg-logo="https://i.imgur.com/RrMD2M5.png" tvg-country="fr" group-title="France" tvg-name="AB1",AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BFMTV.fr@SD" tvg-logo="https://motionbros.org/img/channel/bfm.png" tvg-country="fr" group-title="France" tvg-name="BFM TV",BFM TV
+#EXTINF:-1 tvg-id="BFMTV.fr@SD" tvg-logo="https://i.imgur.com/CEsgWZX.png" tvg-country="fr" group-title="France" tvg-name="BFM TV",BFM TV
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BFMBusiness.fr@SD" tvg-logo="https://motionbros.org/img/channel/bfm-business.svg" http-user-agent="'Mozilla/5.0" tvg-name="BFM Business" tvg-country="fr" group-title="France",BFM Business
+#EXTINF:-1 tvg-id="BFMBusiness.fr@SD" tvg-logo="https://i.imgur.com/HHjt4R7.png" http-user-agent="'Mozilla/5.0" tvg-name="BFM Business" tvg-country="fr" group-title="France",BFM Business
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
 #EXTINF:-1 tvg-id="BFM2.fr@HD" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg" tvg-country="fr" group-title="France" tvg-name="BFM 2",BFM 2
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
-#EXTINF:-1 tvg-id="BFMTechCo.fr@SD" tvg-logo="https://motionbros.org/img/channel/tech-co.svg" http-user-agent="'Mozilla/5.0" tvg-name="BFM Tech&Co" tvg-country="fr" group-title="France",BFM Tech&Co
+#EXTINF:-1 tvg-id="BFMTechCo.fr@SD" tvg-logo="https://i.imgur.com/XsNelrS.png" http-user-agent="'Mozilla/5.0" tvg-name="BFM Tech&Co" tvg-country="fr" group-title="France",BFM Tech&Co
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-logo="https://motionbros.org/img/channel/euronews.png" tvg-country="uk" group-title="UK" tvg-name="Euronews English HD",Euronews English HD
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-logo="https://i.imgur.com/IV8jOT3.png" tvg-country="uk" group-title="UK" tvg-name="Euronews English HD",Euronews English HD
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-logo="https://motionbros.org/img/channel/euronews.png" tvg-country="fr" group-title="France" tvg-name="Euronews French",Euronews French
+#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-logo="https://i.imgur.com/IV8jOT3.png" tvg-country="fr" group-title="France" tvg-name="Euronews French",Euronews French
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
