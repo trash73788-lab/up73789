@@ -12,18 +12,8 @@ http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="Sport" tvg-name="Manchester United TV" tvg-logo="https://i.imgur.com/5VwaKwC.png" group-title="Motion Bros. | Sports" tvg-language="English" tvg-country="Uk",Manchester United
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 
-#EXTINF:-1 tvg-id="RealMadrid.es@Spain" tvg-logo="https://i.imgur.com/EGym9bq.png" group-title="Motion Bros. | Sports" tvg-name="Real Madrid",Real Madrid
-http://88.212.15.50/live/real_madrid_tv/index.m3u8
-
 #EXTINF:-1 tvg-id="Sport" tvg-name="BeIN Sports Xtra Spain" tvg-logo="https://i.imgur.com/mIZ3Hfc.png" group-title="Motion Bros. | Sports" tvg-language="Français" tvg-country="Algeria",BeIN Sports Xtra Spain
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-logo="https://i.imgur.com/PWCdeSx.png" group-title="Motion Bros. | Sports" tvg-name="beIN Sports 1",beIN Sports 1
-https://cp11.adabmedia.com/hls2/bein1.m3u8
-
-
-#EXTINF:-1 tvg-id="Alwan2.dz@MENA" tvg-logo="https://i.imgur.com/tN1XlQE.png" group-title="Motion Bros. | Sports" tvg-name="Alwan Sport 2",Alwan Sport 2
-https://cp11.adabmedia.com/hls2/bein1.m3u8
 
 #EXTINF:-1 tvg-id="NBATV.us@SD" tvg-logo="https://i.imgur.com/Ln3yarW.png" tvg-country="us" group-title="Motion Bros. | Sports" tvg-name="NBA TV",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
